@@ -1,0 +1,276 @@
+{
+  "winner": {
+    "track_id": 146,
+    "source_track_ids": [
+      146
+    ],
+    "start_time": 33.631719,
+    "end_time": 75.395288,
+    "duration": 41.763569,
+    "start_frame": 1005,
+    "end_frame": 2253,
+    "start_footpoint": [
+      1733.3153314027618,
+      1079.3945032018776
+    ],
+    "end_footpoint": [
+      1637.5000530463244,
+      1075.1079549339563
+    ],
+    "median_height": 876.1651916503906
+  },
+  "top_events": [
+    {
+      "track_id": 146,
+      "source_track_ids": [
+        146
+      ],
+      "start_time": 33.631719,
+      "end_time": 75.395288,
+      "duration": 41.763569,
+      "start_frame": 1005,
+      "end_frame": 2253,
+      "start_footpoint": [
+        1733.3153314027618,
+        1079.3945032018776
+      ],
+      "end_footpoint": [
+        1637.5000530463244,
+        1075.1079549339563
+      ],
+      "median_height": 876.1651916503906
+    },
+    {
+      "track_id": 206,
+      "source_track_ids": [
+        206
+      ],
+      "start_time": 35.84037,
+      "end_time": 48.991878,
+      "duration": 13.151508,
+      "start_frame": 1071,
+      "end_frame": 1464,
+      "start_footpoint": [
+        1254.4388110928016,
+        758.169381865869
+      ],
+      "end_footpoint": [
+        1251.1612865679565,
+        791.8759935833725
+      ],
+      "median_height": 459.01698303222656
+    },
+    {
+      "track_id": 307,
+      "source_track_ids": [
+        307
+      ],
+      "start_time": 50.096203,
+      "end_time": 62.444566,
+      "duration": 12.348362999999999,
+      "start_frame": 1497,
+      "end_frame": 1866,
+      "start_footpoint": [
+        1019.968594133235,
+        1062.5719224310158
+      ],
+      "end_footpoint": [
+        571.9395753671438,
+        703.9546503488871
+      ],
+      "median_height": 628.067512512207
+    },
+    {
+      "track_id": 230,
+      "source_track_ids": [
+        230
+      ],
+      "start_time": 37.547054,
+      "end_time": 48.289126,
+      "duration": 10.742072,
+      "start_frame": 1122,
+      "end_frame": 1443,
+      "start_footpoint": [
+        1059.5610592532905,
+        853.5091089570656
+      ],
+      "end_footpoint": [
+        1075.1266411851193,
+        857.5797202697228
+      ],
+      "median_height": 523.0720138549805
+    },
+    {
+      "track_id": 482,
+      "source_track_ids": [
+        482
+      ],
+      "start_time": 75.596074,
+      "end_time": 84.029102,
+      "duration": 8.433027999999993,
+      "start_frame": 2259,
+      "end_frame": 2511,
+      "start_footpoint": [
+        1887.6432342529297,
+        818.0940093994141
+      ],
+      "end_footpoint": [
+        1892.149188904438,
+        805.1265213801419
+      ],
+      "median_height": 432.7554931640625
+    },
+    {
+      "track_id": 413,
+      "source_track_ids": [
+        413
+      ],
+      "start_time": 64.45243,
+      "end_time": 72.584278,
+      "duration": 8.13184799999999,
+      "start_frame": 1926,
+      "end_frame": 2169,
+      "start_footpoint": [
+        1059.9050369262695,
+        749.5758209228516
+      ],
+      "end_footpoint": [
+        1137.7327025372415,
+        814.9202265529486
+      ],
+      "median_height": 493.0995788574219
+    },
+    {
+      "track_id": 208,
+      "source_track_ids": [
+        208
+      ],
+      "start_time": 30.117958,
+      "end_time": 37.446661,
+      "duration": 7.328702999999997,
+      "start_frame": 900,
+      "end_frame": 1119,
+      "start_footpoint": [
+        635.7448043823242,
+        624.7020568847656
+      ],
+      "end_footpoint": [
+        607.2507447358306,
+        723.6325772686345
+      ],
+      "median_height": 377.16912841796875
+    },
+    {
+      "track_id": 2,
+      "source_track_ids": [
+        2
+      ],
+      "start_time": 4.4173,
+      "end_time": 11.444824,
+      "duration": 7.0275240000000005,
+      "start_frame": 132,
+      "end_frame": 342,
+      "start_footpoint": [
+        1201.4145468994323,
+        765.7183431991408
+      ],
+      "end_footpoint": [
+        1354.271305041121,
+        819.9548117419508
+      ],
+      "median_height": 477.69581604003906
+    },
+    {
+      "track_id": 2,
+      "source_track_ids": [
+        2
+      ],
+      "start_time": 12.348363,
+      "end_time": 19.1751,
+      "duration": 6.826737,
+      "start_frame": 369,
+      "end_frame": 573,
+      "start_footpoint": [
+        1325.1174958360998,
+        788.1039560419956
+      ],
+      "end_footpoint": [
+        1383.21070878464,
+        821.781186575483
+      ],
+      "median_height": 475.54425048828125
+    },
+    {
+      "track_id": 342,
+      "source_track_ids": [
+        342
+      ],
+      "start_time": 61.340241,
+      "end_time": 67.062653,
+      "duration": 5.7224119999999985,
+      "start_frame": 1833,
+      "end_frame": 2004,
+      "start_footpoint": [
+        1611.6105377202643,
+        806.540308808943
+      ],
+      "end_footpoint": [
+        1672.755552623128,
+        797.3602652322016
+      ],
+      "median_height": 507.51287841796875
+    }
+  ],
+  "method": {
+    "detector": "yolo26n.pt",
+    "tracker": "bytetrack_stationary.yaml",
+    "measurement": "EMA-smoothed bottom-center footpoint displacement normalized by bounding-box height",
+    "state_machine": {
+      "stationary_speed_threshold": 0.08,
+      "moving_speed_threshold": 0.18,
+      "min_stationary_seconds": 1.2,
+      "velocity_window_seconds": 0.8,
+      "occlusion_gap_seconds": 2.0,
+      "ema_alpha": 0.25,
+      "min_box_height": 20.0
+    },
+    "offline_repair": {
+      "max_gap_seconds": 2.0,
+      "max_normalized_distance": 0.12
+    },
+    "roi": [
+      [
+        0.0,
+        0.3
+      ],
+      [
+        1.0,
+        0.3
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "profile": {
+    "device": "mps",
+    "source_fps": 29.882504238031217,
+    "source_frames": 2556,
+    "source_size": [
+      1920,
+      1080
+    ],
+    "frame_stride": 3,
+    "output_fps": 9.960834746010406,
+    "processed_frames": 850,
+    "elapsed_seconds": 35.181398667,
+    "effective_processed_fps": 24.160494812768665,
+    "inference_latency_p50_ms": 30.51,
+    "inference_latency_p95_ms": 36.454
+  }
+}

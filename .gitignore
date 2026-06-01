@@ -1,0 +1,24 @@
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+.coverage
+.DS_Store
+
+# Local inputs and generated artifacts. Do not commit dataset media or derived
+# video/frame outputs.
+entrance.mov
+*.mov
+*.mp4
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+yolo26n.pt
+results/*.mp4
+results/*.mov
+results/*.jpg
+results/*.jpeg
+results/*.png
+results/smoke_summary.json
